@@ -24,8 +24,9 @@ Notion 데이터베이스에 작성된 글을 매일 자동으로 GitHub 리포�
 | `GIT_USER_NAME` | 커밋에 표시될 사용자 이름 | 선택 | `Gil Dong Hong` |
 | `GIT_USER_EMAIL` | 커밋에 표시될 이메일 (잔디용) | 선택 | `gildong@gmail.com` |
 
-> **Tip:** `GIT_USER_NAME`과 `EMAIL`을 등록하지 않으면 기본값(`GitHub Action`)으로 커밋됩니다. 본인의 깃허브 계정 이메일을 등록하면 잔디(Contribution)가 심어집니다.
 
+> **Tip:** <br/> 🟩잔 디🟩<br/>
+> `GIT_USER_NAME`과 `EMAIL`을 등록하지 않으면 기본값(`GitHub Action`)으로 커밋됩니다. 본인의 깃허브 계정 이메일을 등록하면 잔디(Contribution)가 심어집니다.<br/>
 ---
 
 ## 💻 사용 방법 (Workflows)
